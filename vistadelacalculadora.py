@@ -1,33 +1,26 @@
 import funcion as fu
 
 def calcular_tmb(peso, altura, edad, valor_genero):
-    
-
+    print ("a")
+def ejecutar_calculo_imc(peso: float, altura: float): 
+    imc = fu.calcular_imc(peso, altura)
+    print("su imc es de: ", imc)
 
 def calculadora ():
     print ("menu")
-    print ("Calcular imc")
-    print ("Calcular procentaje de grasa corporal")
-    print ("Calcular TMB")
-    print ("Calcular calorias en acividad")
-    print ("Calcular calorias recomendadas para adelgazar")
+    print ("1. Calcular imc")
+    print ("2. Calcular procentaje de grasa corporal")
+    print ("3. Calcular TMB")
     
-opcion_1 = (input("IMC: "))
-opcion_2 = (input("TMB: "))
-opcion_3 = (input("porcentaje de grasa corporal"))
-opcion_4 = (input("calorias en reposo"))
-opcion_5 = (input("calorias para adelgazar"))
+    opcion_1 = int(input("Digite el numero de la opcion que desea realizar: "))
 
-if opcion_1 == 1:
-    print(("has seleccionado calcular imc"))
-elif opcion_2 == 2:
-    print(("has calculado porcentaje de grasa corporal") fu.calcular_tmb)
-elif opcion_3 == 3:
-    print("has calculado tus calorias en reposo")
-elif opcion_4 == 4:
-    print("has calculado tu calorias en actividad ")
-elif opcion_5 == 5:
-    print("has calculado tus calorias a adelgazar")
+    if opcion_1 == 1:
+        peso = float(input("Cuanto es su peso (kg): "))
+        altura = float(input("Cual es su altura (cm): "))
+        ejecutar_calculo_imc(peso, altura)
+    elif opcion_1 == 2:
+        print("has calculado porcentaje de grasa corporal") 
+    else:
+        print("has calculado tus calorias en reposo")
 
-def iniciar_aplicacion():
-    print (opcion_1, opcion_2, opcion_3, opcion_4, opcion_5)
+    
