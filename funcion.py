@@ -1,16 +1,20 @@
+# Aqui van las funciones
 def calcular_tmb(peso, altura, edad, valor_genero):
-    tmb()
-    tmb = (10 * peso) + (6.25 * altura) - (5 * edad) + valor_genero
-    if valor_genero == "masculino":
-        return 5
+    if valor_genero == 'masculino':
+        tmb = 10 * peso + 6.25 * altura - 5 * edad + 5
+    elif valor_genero == 'femenino':
+        tmb = 10 * peso + 6.25 * altura - 5 * edad - 161
     else:
-        return -161
+        raise ValueError("Sexo debe ser 'masculino' o 'femenino'")
+    return tmb
 
-peso = (input("Cuanto es su peso (kg): "))
-altura = (input("Cual es su altura (cm): "))
-edad = (input("Cuantos años tiene: "))
-valor_genero = (input("Cual es su genero (masculino, femenino): "))
+peso = float(input("Ingrese su peso en kg: "))
+altura = float(input("Ingrese su altura en cm: "))
+edad = int(input("Ingrese su edad en años: "))
+valor_genero = input("Ingrese su género (masculino/femenino): ").lower()
 
 def iniciar_aplicacion():
-    print (peso, altura, edad, valor_genero)
-    return calcular_tmb
+    return round(calcular_tmb(peso, altura, edad, valor_genero), 2)
+
+resultado = iniciar_aplicacion()
+print("Su TMB es:", resultado)
